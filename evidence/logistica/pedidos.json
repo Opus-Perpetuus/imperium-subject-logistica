@@ -1,0 +1,125 @@
+{
+  "id": "subject-logistica.pedidos",
+  "ruta": "GET /pedidos",
+  "esperado": "HTTP 200",
+  "muta": "no",
+  "via": "núcleo /api/m (sesión interna semilla)",
+  "status": 200,
+  "ms": 13,
+  "body": {
+    "data": [],
+    "total_elementos": 0,
+    "message": "Ruta encontrada",
+    "fv_denied": [
+      "custom_data",
+      "payload",
+      "delivery_signature_attachment_id",
+      "contenido",
+      "logistics_events"
+    ],
+    "schema_validation": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "is_active": {
+          "type": "boolean"
+        },
+        "custom_data": {
+          "title": "Campos personalizados",
+          "type": "object",
+          "properties": {}
+        }
+      },
+      "required": [],
+      "metadata": {
+        "state_fields": {
+          "fields": [
+            {
+              "field_name": "estado",
+              "enabled": true,
+              "read_only": false,
+              "values": [
+                {
+                  "value": "pendiente",
+                  "type": "info",
+                  "display_leyend": "Pendiente",
+                  "color": "#ffc107",
+                  "icon": "fas fa-hourglass-half"
+                },
+                {
+                  "value": "asignado",
+                  "type": "info",
+                  "display_leyend": "Asignado",
+                  "color": "#0d6efd",
+                  "icon": "fas fa-user-check"
+                },
+                {
+                  "value": "cargado",
+                  "type": "info",
+                  "display_leyend": "Cargado",
+                  "color": "#0dcaf0",
+                  "icon": "fas fa-box"
+                },
+                {
+                  "value": "en_ruta",
+                  "type": "info",
+                  "display_leyend": "En ruta",
+                  "color": "#198754",
+                  "icon": "fas fa-truck"
+                },
+                {
+                  "value": "entregado",
+                  "type": "info",
+                  "display_leyend": "Entregado",
+                  "color": "#198754",
+                  "icon": "fas fa-check-circle"
+                },
+                {
+                  "value": "incidencia",
+                  "type": "info",
+                  "display_leyend": "Incidencia",
+                  "color": "#dc3545",
+                  "icon": "fas fa-exclamation-triangle"
+                },
+                {
+                  "value": "cancelado",
+                  "type": "info",
+                  "display_leyend": "Cancelado",
+                  "color": "#6c757d",
+                  "icon": "fas fa-ban"
+                }
+              ]
+            }
+          ],
+          "has_state_fields": true
+        },
+        "model_id": "subject-logistica/pedidos",
+        "attachment_fields": [],
+        "batch_import": {
+          "available_fields": [
+            "name",
+            "description",
+            "is_active"
+          ],
+          "helper_fields": [],
+          "automatic_match_fields": [
+            "name",
+            "description"
+          ],
+          "matchable_fields": []
+        },
+        "custom_fields": {
+          "fields": [],
+          "by_path": {},
+          "has_custom_fields": false
+        }
+      }
+    }
+  },
+  "sin_sesion_status": 401
+}
