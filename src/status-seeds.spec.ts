@@ -26,7 +26,7 @@ describe("status seeds", () => {
       expect(s.status_fields).toEqual(["estado"]);
       expect(s.options.every((o) => o.field_name === "estado")).toBe(true);
       expect(
-        s.options.every((o) => /^#[0-9a-f]{6}$/.test(o.color) && /^fas fa-[a-z0-9-]+$/.test(o.icon ?? "")),
+        s.options.every((o) => /^#[0-9a-f]{6}$/.test(o.color) && /^[a-z][a-z0-9-]*$/.test(o.icon ?? "")),
       ).toBe(true);
       expect(s.options.map((o) => o.value)).toEqual(LOGISTICS_STATUS_OPTIONS.map((o) => o.value));
     }
